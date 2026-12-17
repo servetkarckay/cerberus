@@ -1,0 +1,11 @@
+Cerberus is an independent Rust implementation of the safety architecture
+ideas in BaaRai/ARTEX (https://github.com/BaaRai/ARTEX, AGPL-3.0) - written
+scope enforcement, approval-style gating, argv-prefix allowlists, budgets and
+an audit trail - combined with the engagement methodology ideas
+(recon/enumerate/validation workflow, findings and report structure) of
+H-mmer/pentest-agents (https://github.com/H-mmer/pentest-agents).
+
+No source code from either repository is copied into this repository.
+Cerberus is deny-by-default: it refuses to run anything without a written,
+explicitly authorized scope file, and it is designed exclusively for testing
+systems the operator is explicitly authorized to test.
